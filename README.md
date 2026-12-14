@@ -27,7 +27,7 @@ _**note**_ - See current repo tooling the secure agentic stack 👉 [pqcsig1](ht
 #### 🌱 In Queue
 - Building secure and blockchain based agentic infrastructure  
   - [neuzida](https://neuzida.ai)
-- Applying secure by design workflows, i.e. PQ Security
+- Applying secure by design workflows, i.e. PQAI Security
 - Managing projects/iterations by data & metrics
 - Tooling for the post knowledge work era, i.e. wisdom-tooling  
 
