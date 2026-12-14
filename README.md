@@ -1,6 +1,6 @@
 <p align="center">
-  <a href="https://nerissa.ai"><img src="https://img.shields.io/badge/reach%20me-nerissa.ai-F5A524?style=flat-square" alt="reach me at neuzida.ai" /></a>
-  <img src="https://img.shields.io/badge/focus-secure%20agentic%20stack-2775CA?style=flat-square" alt="focus: hybrid agentic stack" />
+  <a href="https://neuzida.ai"><img src="https://img.shields.io/badge/reach%20me-neuzida.ai-F5A524?style=flat-square" alt="reach me at neuzida.ai" /></a>
+  <img src="https://img.shields.io/badge/focus-hybrid%20agentic%20stack-2775CA?style=flat-square" alt="focus: hybrid agentic stack" />
   <img src="https://img.shields.io/badge/open-source%20enthusiast-0F2138?style=flat-square" alt="open-source enthusiast" />
 </p>
 
