@@ -1,12 +1,6 @@
-<picture>
-  <source media="(max-width: 767px)" srcset="assets/profile-banner-mobile.svg" />
-  <img src="assets/profile-banner.svg" alt="pqcsig— agentic AI blockchain infrastructure" />
-</picture>
-
-
 <p align="center">
-  <a href=""><img src="https://img.shields.io/badge/reach%20me-nerissa.ai-F5A524?style=flat-square" alt="neuzida.ai" /></a>
-  <img src="https://img.shields.io/badge/focus-secure%20agentic%20stack-2775CA?style=flat-square" alt="focus: hybrid agentic stack" />
+  <a href="https://nerissa.ai"><img src="https://img.shields.io/badge/reach%20me-nerissa.ai-F5A524?style=flat-square" alt="reach me at nerissa.ai" /></a>
+  <img src="https://img.shields.io/badge/focus-secure%20agentic%20stack-2775CA?style=flat-square" alt="focus: secure agentic stack" />
   <img src="https://img.shields.io/badge/open-source%20enthusiast-0F2138?style=flat-square" alt="open-source enthusiast" />
 </p>
 
@@ -27,7 +21,7 @@
 <td width="50%" valign="top">
 
 
-_**note**_ - See current repo tooling the secure agentic stack 👉 [pqcsig1](https://github.com/pqcsig1
+_**note**_ - See current repo tooling the secure agentic stack 👉 [pqcsig1](https://github.com/pqcsig1)
 
 
 #### 🌱 In Queue
@@ -37,14 +31,10 @@ _**note**_ - See current repo tooling the secure agentic stack 👉 [pqcsig1](ht
 - Managing projects/iterations by data & metrics
 - Tooling for the post knowledge work era, i.e. wisdom-tooling  
 
-- DeEd project - _on hold_ (decentralized education solution w/credential verification 
+- DeEd project - _on hold_ (decentralized education solution w/credential verification)
     - [Webmazer Project](https://neuzida.io)
 
 #### 👩🏽‍💻&nbsp;Support the maintenance of my open source work by [buying me a coffee](https://www.buymeacoffee.com/Nerissa.ai ) for now, and soon sponsor me here &nbsp;🤗
-
-    </ul>
-  </li>
-</ul>
 
 </td>
 </tr>

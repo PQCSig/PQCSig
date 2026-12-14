@@ -2,3 +2,4 @@
 AGENTS.md
 .venv/
 docs/
+.DS_Store
