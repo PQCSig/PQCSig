@@ -1,3 +1,4 @@
-.agents/skills/
+.agents/
 AGENTS.md
 .venv/
+docs/

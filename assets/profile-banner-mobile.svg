@@ -22,33 +22,30 @@
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">
     <!-- the thesis -->
     <rect x="40" y="48" width="10" height="10" fill="#F5A524"/>
-    <text x="60" y="58" font-size="14" letter-spacing="1" fill="#F5A524">PQCSIG1 &#183; SECURE-BY-DESIGN RESEARCH &#183; AI &#215; BLOCKCHAIN</text>
+    <text x="60" y="58" font-size="14" letter-spacing="1" fill="#F5A524">PQCSIG &#183; SECURE-BY-DESIGN RESEARCH &#183; AI &#215; BLOCKCHAIN</text>
 
-    <text x="40" y="92" font-size="16" fill="#7FA0BF">&#8220;The Agent Economy is the dark matter economy.&#8221;</text>
-    <text x="40" y="112" font-size="16" fill="#7FA0BF">&#8212; Raoul Pal</text>
-    <text x="40" y="140" font-size="16" fill="#9FB3C8">Blockchain is the dark energy &#8212; the internet&#8217;s</text>
-    <text x="40" y="160" font-size="16" fill="#9FB3C8">trustless layer. &#8212; Nerissa K.A.</text>
+    <text x="40" y="92" font-size="16" fill="#7FA0BF">&#8220;The Blockchain Backed Agent Economy.&#8221;</text>
 
-    <text x="38" y="216" font-size="46" font-weight="700" fill="#EAF2FB">The agent economy</text>
-    <text x="38" y="270" font-size="46" font-weight="700" fill="#EAF2FB">is dark matter.</text>
 
-    <text x="40" y="312" font-size="19" fill="#9FB3C8">Instruments for the invisible 95%: secure</text>
-    <text x="40" y="336" font-size="19" fill="#9FB3C8">agentic infrastructure, wisdom-tooling, and</text>
+    <text x="40" y="312" font-size="19" fill="#9FB3C8">Web3</text>
+    <text x="40" y="336" font-size="19" fill="#9FB3C8">agentic infrastructure</text>
     <text x="40" y="360" font-size="19" fill="#9FB3C8">post-quantum security on-chain.</text>
 
     <!-- pillar chips: all the repos, one stack -->
     <g font-size="18">
       <rect x="40" y="392" width="125" height="34" rx="17" fill="#1A1706" stroke="#F5A524"/>
-      <text x="102" y="415" text-anchor="middle" fill="#F5A524">SAC AGENT</text>
+      <text x="102" y="415" text-anchor="middle" fill="#F5A524">DECENTRALIZED</text>
       <rect x="175" y="392" width="104" height="34" rx="17" fill="#0F2138" stroke="#23405F"/>
       <text x="227" y="415" text-anchor="middle" fill="#EAF2FB">AGENTIC</text>
       <rect x="289" y="392" width="147" height="34" rx="17" fill="#0F2138" stroke="#23405F"/>
-      <text x="362" y="415" text-anchor="middle" fill="#EAF2FB">PQ SECURITY</text>
+      <text x="362" y="415" text-anchor="middle" fill="#EAF2FB">TRUSTLESS</text>
       <rect x="40" y="436" width="136" height="34" rx="17" fill="#0F2138" stroke="#23405F"/>
-      <text x="108" y="459" text-anchor="middle" fill="#EAF2FB">BLOCKCHAIN</text>
+      <text x="108" y="459" text-anchor="middle" fill="#EAF2FB">PERMISSIONLESS</text>
       <rect x="186" y="436" width="147" height="34" rx="17" fill="#0F2138" stroke="#23405F"/>
       <text x="259" y="459" text-anchor="middle" fill="#EAF2FB">OPEN SOURCE</text>
     </g>
+
+      <!-- Refactor each below (shown as example only -->
 
     <!-- the orbit of how it works -->
     <circle cx="300" cy="652" r="150" fill="url(#orbitGlow)"/>
@@ -119,7 +116,7 @@
       <animateMotion path="M300,540 A112,112 0 0 1 412,652 A112,112 0 0 1 300,764 A112,112 0 0 1 188,652 A112,112 0 0 1 300,540" dur="9s" begin="4.5s" repeatCount="indefinite"/>
     </circle>
 
-    <text x="300" y="830" text-anchor="middle" font-size="14" fill="#5F7A99">secure by design &#183; fail-closed &#183; audited</text>
-    <text x="300" y="852" text-anchor="middle" font-size="14" fill="#5F7A99">the invisible 95% &#183; machine-to-machine value transfer</text>
+    <text x="300" y="830" text-anchor="middle" font-size="14" fill="#5F7A99">secure by design &#183; smart contract &#183; audited</text>
+    <text x="300" y="852" text-anchor="middle" font-size="14" fill="#5F7A99"> internet of Agents &#183; machine-to-machine value transfer</text>
   </g>
 </svg>
